@@ -1,0 +1,1 @@
+printf ".venv/\n__pycache__/\n.ipynb_checkpoints/\n" >> .gitignore
