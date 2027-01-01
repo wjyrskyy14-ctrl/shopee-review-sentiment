@@ -1,0 +1,27 @@
+{
+  "model_name": "LogisticRegression + TfidfVectorizer(ngram_range=(1, 2))",
+  "app_id": "com.shopee.id",
+  "label_mapping": {
+    "0": "Positif",
+    "1": "Negatif"
+  },
+  "ngram_range": [
+    1,
+    2
+  ],
+  "dataset_raw_rows": 10000,
+  "dataset_clean_rows": 7031,
+  "train_rows": 5624,
+  "test_rows": 1407,
+  "date_range": {
+    "start": "2026-11-24",
+    "end": "2026-12-27"
+  },
+  "metrics_test": {
+    "accuracy": 0.8905,
+    "precision_negatif": 0.8531,
+    "recall_negatif": 0.9127,
+    "f1_negatif": 0.8819
+  },
+  "trained_at": "2027-01-01 16:44:05"
+}

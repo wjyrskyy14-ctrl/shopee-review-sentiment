@@ -1,1 +1,3 @@
-printf ".venv/\n__pycache__/\n.ipynb_checkpoints/\n" >> .gitignore
+.venv/
+__pycache__/
+.ipynb_checkpoints/

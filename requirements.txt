@@ -1,0 +1,9 @@
+google-play-scraper
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+joblib
+streamlit
+jupyter
